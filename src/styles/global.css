@@ -1,0 +1,10 @@
+@import '@gr8rs/shared/styles/global.css';
+@import '@gr8rs/shared/components/Menu.css';
+@import '../themes/variables.css';
+@import '../themes/classic.css';
+@import '../themes/dark.css';
+@import '../themes/neon.css';
+
+body {
+  touch-action: manipulation;
+}

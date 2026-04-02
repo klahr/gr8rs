@@ -1,0 +1,74 @@
+.game-card {
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-xl);
+  padding: 2rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+  text-align: center;
+  text-decoration: none;
+  color: inherit;
+  box-shadow: var(--shadow-md);
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast),
+    border-color var(--transition-fast),
+    background var(--transition-normal);
+  width: 100%;
+  max-width: 320px;
+}
+
+.game-card:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--accent);
+}
+
+.game-icon {
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--radius-full);
+  background: var(--bg-tertiary);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.6rem;
+  line-height: 1;
+  transition: background var(--transition-normal);
+}
+
+.game-card:hover .game-icon {
+  background: var(--accent-light);
+}
+
+.game-title {
+  font-size: 1.3rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+.game-description {
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+  line-height: 1.5;
+}
+
+.game-play-btn {
+  margin-top: auto;
+  padding: 0.6rem 2rem;
+  border-radius: var(--radius-md);
+  background: var(--accent);
+  color: var(--text-on-color);
+  font-weight: 600;
+  font-size: 0.9rem;
+  letter-spacing: 0.02em;
+  box-shadow: 0 0 10px var(--accent-light);
+  transition: transform var(--transition-fast),
+    box-shadow var(--transition-fast);
+}
+
+.game-card:hover .game-play-btn {
+  transform: translateY(-1px);
+  box-shadow: 0 0 18px var(--accent-light);
+}
