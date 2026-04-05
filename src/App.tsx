@@ -35,6 +35,20 @@ export function App() {
           playLabel={t.playNow}
           icon="&#x1F9E9;"
         />
+        <GameCard
+          title="The Singing Sands"
+          description={t.singingSandsDescription}
+          href="https://the-singing-sands.r8.rs"
+          playLabel={t.playNow}
+          icon="&#x1F943;"
+        />
+        <GameCard
+          title="Pop"
+          description={t.popDescription}
+          href="https://pop.r8.rs"
+          playLabel={t.playNow}
+          icon="&#x1F4DA;"
+        />
       </main>
     </div>
   );

@@ -6,6 +6,8 @@ The portal site for [g.r8.rs](https://g.r8.rs) — a collection of free, open-so
 
 - **[Ludo](https://ludo.r8.rs)** — classic board game for 2–4 players
 - **[Jigsaw](https://jigsaw.r8.rs)** — upload any image and solve it as a puzzle
+- **[The Singing Sands](https://the-singing-sands.r8.rs)** — story-driven whisky distillery simulator set on Islay
+- **[Pop](https://pop.r8.rs)** — puzzle game based on stack-based programming
 
 ## Features
 
