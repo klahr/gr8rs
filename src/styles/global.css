@@ -5,10 +5,12 @@
 @import '../themes/dark.css';
 @import '../themes/neon.css';
 
-html, body {
-  height: auto;
+html,
+body,
+#root {
+  height: auto !important;
   min-height: 100dvh;
-  overflow-y: auto;
+  overflow: visible !important;
 }
 
 body {
@@ -16,5 +18,5 @@ body {
 }
 
 #root {
-  min-height: 100%;
+  justify-content: flex-start !important;
 }
