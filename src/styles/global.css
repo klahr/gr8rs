@@ -5,12 +5,16 @@
 @import '../themes/dark.css';
 @import '../themes/neon.css';
 
+html, body {
+  height: auto;
+  min-height: 100dvh;
+  overflow-y: auto;
+}
+
 body {
   touch-action: manipulation;
 }
 
 #root {
   min-height: 100%;
-  height: auto;
-  overflow-y: auto;
 }
