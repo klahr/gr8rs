@@ -8,3 +8,9 @@
 body {
   touch-action: manipulation;
 }
+
+#root {
+  min-height: 100%;
+  height: auto;
+  overflow-y: auto;
+}
