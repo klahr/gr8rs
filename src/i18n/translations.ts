@@ -9,6 +9,7 @@ export interface TranslationStrings extends SharedTranslationStrings {
   jigsawDescription: string;
   singingSandsDescription: string;
   popDescription: string;
+  gyllenetimmenDescription: string;
   aboutText: string;
 }
 
@@ -20,6 +21,7 @@ const en: TranslationStrings = {
   jigsawDescription: 'Upload any image and solve it as a jigsaw puzzle.',
   singingSandsDescription: 'A story-driven whisky distillery simulator set on Islay.',
   popDescription: 'A puzzle game based on stack-based programming.',
+  gyllenetimmenDescription: 'A real-time narrative game. You\u2019ve found a stranger\u2019s phone \u2014 read along as the pieces fall into place.',
   aboutText: 'Greater Software is a collection of simple, free browser games. Open source under GPL-3, with no ads, no tracking, and no data collection. Just games.',
 
   settings: 'Settings',
@@ -43,6 +45,7 @@ const sv: TranslationStrings = {
   jigsawDescription: 'Ladda upp en bild och l\u00e4gg den som pussel.',
   singingSandsDescription: 'En berättelsestyrd whiskydestillerisimulator på Islay.',
   popDescription: 'Ett pusselspel baserat på stackprogrammering.',
+  gyllenetimmenDescription: 'Ett narrativt spel i realtid. Du har hittat en främlings telefon — läs med medan pusselbitarna faller på plats.',
   aboutText: 'Greater Software \u00e4r en samling enkla, gratis webbspel. \u00d6ppen k\u00e4llkod under GPL-3, utan reklam, sp\u00e5rning eller datainsamling. Bara spel.',
 
   settings: 'Inst\u00e4llningar',
@@ -66,6 +69,7 @@ const es: TranslationStrings = {
   jigsawDescription: 'Sube cualquier imagen y resu\u00e9lvela como rompecabezas.',
   singingSandsDescription: 'Un simulador narrativo de destiler\u00eda de whisky ambientado en Islay.',
   popDescription: 'Un juego de puzles basado en programaci\u00f3n de pilas.',
+  gyllenetimmenDescription: 'Un juego narrativo en tiempo real. Has encontrado el tel\u00e9fono de un desconocido: lee mientras las piezas encajan.',
   aboutText: 'Greater Software es una colecci\u00f3n de juegos de navegador sencillos y gratuitos. C\u00f3digo abierto bajo GPL-3, sin publicidad, sin rastreo y sin recogida de datos. Solo juegos.',
 
   settings: 'Ajustes',
@@ -89,6 +93,7 @@ const de: TranslationStrings = {
   jigsawDescription: 'Lade ein Bild hoch und l\u00f6se es als Puzzle.',
   singingSandsDescription: 'Ein storybasierter Whisky-Destillerie-Simulator auf Islay.',
   popDescription: 'Ein Knobelspiel basierend auf stackbasierter Programmierung.',
+  gyllenetimmenDescription: 'Ein Echtzeit-Erz\u00e4hlspiel. Du hast das Handy einer fremden Person gefunden \u2013 lies mit, w\u00e4hrend sich die Teile zusammenf\u00fcgen.',
   aboutText: 'Greater Software ist eine Sammlung einfacher, kostenloser Browserspiele. Open Source unter GPL-3, ohne Werbung, ohne Tracking und ohne Datenerfassung. Einfach Spiele.',
 
   settings: 'Einstellungen',
@@ -112,6 +117,7 @@ const fr: TranslationStrings = {
   jigsawDescription: 'T\u00e9l\u00e9chargez une image et r\u00e9solvez-la en puzzle.',
   singingSandsDescription: 'Un simulateur narratif de distillerie de whisky sur l\u2019\u00eele d\u2019Islay.',
   popDescription: 'Un jeu de r\u00e9flexion bas\u00e9 sur la programmation par pile.',
+  gyllenetimmenDescription: 'Un jeu narratif en temps r\u00e9el. Vous avez trouv\u00e9 le t\u00e9l\u00e9phone d\u2019un inconnu \u2014 lisez pendant que les pi\u00e8ces s\u2019assemblent.',
   aboutText: 'Greater Software est une collection de jeux de navigateur simples et gratuits. Code source ouvert sous GPL-3, sans publicit\u00e9, sans pistage et sans collecte de donn\u00e9es. Juste des jeux.',
 
   settings: 'Param\u00e8tres',

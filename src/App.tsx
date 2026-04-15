@@ -49,6 +49,13 @@ export function App() {
           playLabel={t.playNow}
           icon="&#x1F4DA;"
         />
+        <GameCard
+          title="Den Gyllene Timmen"
+          description={t.gyllenetimmenDescription}
+          href="https://den-gyllene-timmen.r8.rs"
+          playLabel={t.playNow}
+          icon="&#x1F4F1;"
+        />
       </main>
     </div>
   );
