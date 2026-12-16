@@ -17,7 +17,7 @@ The portal site for [g.r8.rs](https://g.r8.rs) — a collection of free, open-so
 
 ## Tech stack
 
-React 19, TypeScript, Vite, Zustand, [@gr8rs/shared](https://git.sr.ht/~klahr/gr8rs-shared).
+React 19, TypeScript, Vite, Zustand, [@gr8rs/shared](https://github.com/klahr/gr8rs-shared).
 
 ## Getting started
 
